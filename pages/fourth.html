@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework-6</title>
+    <link rel="stylesheet" href="../css/style.css" >
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="../index.html">1</a></li>
+                <li><a href="second.html">2</a></li>
+                <li><a href="reset.html">3</a></li>
+                <li><a href="third.html">4</a></li>
+                <li><a href="fourth.html">5</a></li>
+                <li><a href="fifth.html">6</a></li>
+                <li><a href="sixth.html">7</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1 class="zagolovok"> Практика з float та clear</h1>
+    <div class="four"> 
+        <div class="text">
+    <img src="../img/img1.jpeg.jpg" alt="left" class="img-left" width="200">
+    Це приклад, де картинка зліва (<code>float: left</code>). Текст обтікає її з правого боку. 
+    Якщо абзац довший, то весь текст буде розташовуватись навколо картинки, поки не закінчиться висота картинки.
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus bibendum libero a ipsum tempor, nec tincidunt erat placerat.
+  </div>
+
+  <div class="text">
+    <img src="../img/img2.jpeg.jpg" alt="right" class="img-right" width="300">
+    Тут картинка з правого боку (<code>float: right</code>). Тепер текст обтікає її зліва. 
+    Цей метод часто використовують для розташування ілюстрацій у статтях.
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Donec tincidunt ipsum vitae libero cursus, at fringilla est pulvinar.
+  </div>
+
+  <div class="clear">
+    Я використовую <code>clear: both;</code>, тому з’являюсь нижче за всі «плаваючі» картинки.  
+    Без clear цей блок міг би "залазити" під зображення.
+  </div>
+    </div>
+</body>
+</html>

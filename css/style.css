@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{ 
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #000;
+    background-color: rgb(243, 243, 193);
+}
+
+.menu {
+    max-width: 600px;
+    margin: 20px auto; 
+    list-style: none ;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    padding: 20px 30px;
+    border-radius: 8px; 
+}
+
+.menu li a {
+    text-decoration: none; 
+    margin: 20px 20px;
+    padding: 20px 20px;
+    color: yellow;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.menu li a:hover {
+    content: "" ;
+    background: yellow;
+    color: black ;
+    transform: scale(1.2);
+    transition: 1s ; 
+}
+
+.zagolovok {
+    display: flex;
+    justify-content: center;
+    padding: 30px 30px;
+
+}
+
+.block{
+    text-align: center;
+    padding: 30px 30px;
+}
+
+.inline {
+    text-align: center;
+    padding: 30px 30px;
+}
+
+.norm-res-css, .second-zagolovok {
+    text-align: center;
+    padding: 30px 30px;
+}
+
+.padding {
+    text-align: center;
+    padding: 30px 30px;
+}
+
+.block-two {
+    text-align: center;
+    padding: 30px 30px;
+    display: block ;
+    background: lightgreen;
+}
+
+.inline-two {
+    text-align: center;
+    padding: 30px 30px;
+    display: inline ;
+    background: pink;
+}
+
+.flex {
+    display: flex;
+    gap: 10px;
+    background: lightgray;
+    justify-content: center;
+}
+
+.box1 {
+    width: 100px; 
+    padding: 20px; 
+    border: 5px solid red; 
+    box-sizing: content-box;
+    margin: auto;
+}
+
+.box2 {
+    width: 100px; 
+    padding: 20px; 
+    border: 5px solid blue; 
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.img-left {
+    float: left;          
+    margin: 10px;
+    border: 3px solid blue;
+    }
+
+.img-right {
+  float: right;          
+  margin: 10px;
+  border: 3px solid red;
+}
+
+.text {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.clear {
+    clear: both;           
+    background: lightgray;
+    padding: 10px;
+}
+
+.container {
+    width: 200px; 
+    height: 100px;
+    border: 2px solid black;
+    overflow: auto; 
+    margin: 20px auto;
+}
+
+.container-two {
+    width: 200px; 
+    height: 100px;
+    border: 2px solid black;
+    overflow: visible; 
+     margin: 20px auto;
+}
+
+.container-three {
+    width: 200px; 
+    height: 100px;
+    border: 2px solid black;
+    overflow: hidden; 
+     margin: 20px auto;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px; 
+}
+
+.static { 
+    position: static; 
+    background: lightgray; 
+}
+  
+.relative { 
+    position: relative; 
+    left: 20px; 
+    background: lightgreen; }
+  
+.absolute { 
+    position: absolute; 
+    top: 50px; 
+    left: 50px; 
+    background: pink; }
+  
+.fixed { 
+    position: fixed; 
+    top: 0; 
+    right: 0; 
+    background: orange; }
+  
+.sticky { 
+    position: sticky; 
+    top: 0; 
+    background: lightblue; }
